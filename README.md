@@ -1,112 +1,51 @@
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · prachi-singh29</sub></p>
-<h1>Prachi Singh</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Turning ambitious ideas into reliable software</p>
-<p><strong>● Building and sharing work in public</strong></p>
+<img src="header.svg" alt="prachi - animated ascii header" width="100%" />
 
-<p><a href="https://github.com/prachi-singh29">GitHub</a></p>
-</td>
-<td width="36%" valign="middle">
-<img src="https://avatars.githubusercontent.com/u/210139591?u=8dd472420f6d3f7931990580d2cfb33c84dcb288&amp;v=4" width="180" alt="Prachi Singh GitHub avatar" />
-</td>
-</tr>
-</table>
+<img src="https://komarev.com/ghpvc/?username=prachi-singh29&label=visitors&color=8b6fd6&style=flat-square" alt="profile views" />
 
-<h2>What teams can evaluate quickly</h2>
+## about me
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · JavaScript · Python</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>13 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>99 contributions · 38 active days</p></td>
-</tr>
-</table>
+Final-year Computer Science student at **VIT Bhopal** (graduating June 2027).
+I like building ML / computer-vision apps and backend systems. Java is my core language, and most of my projects are written in Python.
 
-<p><sub>Turning ambitious ideas into reliable software</sub></p>
+## projects
 
-<h2>Proof at a glance</h2>
+- **[smart-traffic-analytics](https://github.com/prachi-singh29/smart-traffic-analytics)** · Python
+  Real-time traffic analytics system using YOLOv8, ByteTrack, OpenCV and Streamlit.
+- **[waybill-last-mile-delivery-tracker](https://github.com/prachi-singh29/waybill-last-mile-delivery-tracker)** · JavaScript
+  Zero-dependency last-mile delivery tracker: auto-rated orders, smart agent assignment, live tracking.
+- **[Breast-Cancer-Detection](https://github.com/prachi-singh29/Breast-Cancer-Detection)** · Jupyter Notebook
+  Breast cancer classification with machine learning and a Streamlit web app for real-time predictions.
+- **[flux](https://github.com/prachi-singh29/flux)** · React, TypeScript, FastAPI, PostgreSQL, WebSockets
+  Real-time collaborative Kanban board SaaS.
+- **[Ledger-expense-tracker](https://github.com/prachi-singh29/Ledger-expense-tracker)** · Spring Boot 3 / Java 17, React 18 + Vite + Tailwind CSS, MySQL
+  Full-stack expense tracking app.
+- **[gradient-box](https://github.com/prachi-singh29/gradient-box)** · Python
 
-<table width="100%">
-<tr>
-<td width="25%"><strong>13</strong><br /><sub>Repositories</sub></td>
-<td width="25%"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%"><strong>99</strong><br /><sub>Contributions</sub></td>
-<td width="25%"><strong>1</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+## tech stack
 
-<p>
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=prachi-singh29"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=prachi-singh29&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F210139591%3Fu%3D8dd472420f6d3f7931990580d2cfb33c84dcb288%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=prachi-singh29&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F210139591%3Fu%3D8dd472420f6d3f7931990580d2cfb33c84dcb288%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Prachi Singh GitHub proof metrics" />
-</picture></a>
-</p>
+**languages**<br />
+<img src="https://skillicons.dev/icons?i=java,python,js,ts,html&theme=light" alt="languages" />
 
-<h2>Selected work</h2>
+**backend**<br />
+<img src="https://skillicons.dev/icons?i=spring,fastapi,postgres,mysql" alt="backend" />
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=prachi-singh29&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F210139591%3Fu%3D8dd472420f6d3f7931990580d2cfb33c84dcb288%26v%3D4&repos=prachi-singh29%2Fwaybill-last-mile-delivery-tracker%2Cprachi-singh29%2FBreast-Cancer-Detection%2Cprachi-singh29%2Fgradient-box%2Cprachi-singh29%2Fsmart-traffic-analytics&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=prachi-singh29&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F210139591%3Fu%3D8dd472420f6d3f7931990580d2cfb33c84dcb288%26v%3D4&repos=prachi-singh29%2Fwaybill-last-mile-delivery-tracker%2Cprachi-singh29%2FBreast-Cancer-Detection%2Cprachi-singh29%2Fgradient-box%2Cprachi-singh29%2Fsmart-traffic-analytics&v=recruiter-projects-1&mode=dark" width="100%" alt="Prachi Singh selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/prachi-singh29/waybill-last-mile-delivery-tracker">waybill-last-mile-delivery-tracker</a></h3>
-<p>Zero-dependency last-mile delivery tracker: auto-rated orders, smart agent assignment, live tracking.</p>
-<p><sub>JavaScript · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/prachi-singh29/waybill-last-mile-delivery-tracker">Read the repository →</a></p>
-</td>
-</tr>
-</table>
+**frontend**<br />
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,js,ts&theme=light" alt="frontend" />
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/prachi-singh29/Breast-Cancer-Detection">Breast-Cancer-Detection</a></h3><p>Breast cancer classification using Machine Learning with a Streamlit web app for real-time predictions.</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/prachi-singh29/gradient-box">gradient-box</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/prachi-singh29/smart-traffic-analytics">smart-traffic-analytics</a></h3><p>Real-time traffic analytics system using YOLOv8, ByteTrack, OpenCV, and Streamlit.</p><p><sub>Python · ⭐ 0</sub></p></td>
-</tr>
-</table>
+**ml / cv**<br />
+<img src="https://skillicons.dev/icons?i=opencv,python&theme=light" alt="ml cv" /> YOLOv8 · ByteTrack · Streamlit
 
-<h2>Technical toolkit</h2>
+## languages on github
 
-<p>
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=prachi-singh29&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F210139591%3Fu%3D8dd472420f6d3f7931990580d2cfb33c84dcb288%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=prachi-singh29&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F210139591%3Fu%3D8dd472420f6d3f7931990580d2cfb33c84dcb288%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Prachi Singh technology stack" />
-</picture>
-</p>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prachi-singh29&layout=compact&hide=jupyter%20notebook&langs_count=6&bg_color=f5f0ff&title_color=6d4fc2&text_color=3f3560&icon_color=8b6fd6&border_color=d1c4f5" alt="top languages" />
 
-<table width="100%">
-<tr>
-<td width="20%"><strong>Jupyter Notebook</strong><br /><sub>76% of public code</sub></td>
-<td width="20%"><strong>JavaScript</strong><br /><sub>8% of public code</sub></td>
-<td width="20%"><strong>Python</strong><br /><sub>6% of public code</sub></td>
-<td width="20%"><strong>HTML</strong><br /><sub>3% of public code</sub></td>
-<td width="20%"><strong>TypeScript</strong><br /><sub>3% of public code</sub></td>
-</tr>
-</table>
+## contribution activity
 
-<h2>Consistency signal</h2>
+<img src="https://raw.githubusercontent.com/prachi-singh29/prachi-singh29/output/github-snake.svg" alt="contribution snake" width="100%" />
 
-<p>
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=prachi-singh29&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F210139591%3Fu%3D8dd472420f6d3f7931990580d2cfb33c84dcb288%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=prachi-singh29&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F210139591%3Fu%3D8dd472420f6d3f7931990580d2cfb33c84dcb288%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Prachi Singh contribution activity" />
-</picture>
-</p>
+<img src="https://github-readme-stats.vercel.app/api/?username=prachi-singh29&show_icons=true&hide_rank=true&bg_color=f5f0ff&title_color=6d4fc2&text_color=3f3560&icon_color=8b6fd6&border_color=d1c4f5" alt="github stats" height="170" />
+<img src="https://streak-stats.demolab.com/?user=prachi-singh29&background=F5F0FF&ring=8B6FD6&fire=8B6FD6&currStreakLabel=6D4FC2&sideLabels=3F3560&currStreakNum=3F3560&sideNums=3F3560&dates=7B6F9E&stroke=D1C4F5&border=D1C4F5" alt="streak" height="170" />
 
-<hr />
-
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle"><a href="https://github.com/prachi-singh29">GitHub</a></td>
-</tr>
-</table>
-
-<p><sub>Prachi Singh · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=prachi-singh29">GitSkins</a></sub></p>
+```text
+=^.^=
+```
