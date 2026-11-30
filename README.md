@@ -1,5 +1,3 @@
-<div align="center">
-
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
@@ -11,12 +9,11 @@
 
 <p><a href="https://github.com/prachi-singh29">GitHub</a></p>
 </td>
-<td width="36%" valign="middle" align="center">
+<td width="36%" valign="middle">
 <img src="https://avatars.githubusercontent.com/u/210139591?u=8dd472420f6d3f7931990580d2cfb33c84dcb288&amp;v=4" width="180" alt="Prachi Singh GitHub avatar" />
 </td>
 </tr>
 </table>
-</div>
 
 <h2>What teams can evaluate quickly</h2>
 
@@ -34,14 +31,14 @@
 
 <table width="100%">
 <tr>
-<td width="25%" align="center"><strong>13</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>99</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>1</strong><br /><sub>Followers</sub></td>
+<td width="25%"><strong>13</strong><br /><sub>Repositories</sub></td>
+<td width="25%"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%"><strong>99</strong><br /><sub>Contributions</sub></td>
+<td width="25%"><strong>1</strong><br /><sub>Followers</sub></td>
 </tr>
 </table>
 
-<p align="center">
+<p>
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=prachi-singh29"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=prachi-singh29&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F210139591%3Fu%3D8dd472420f6d3f7931990580d2cfb33c84dcb288%26v%3D4&v=recruiter-stats-1&mode=light" />
   <img src="https://www.gitskins.com/api/section/stats?username=prachi-singh29&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F210139591%3Fu%3D8dd472420f6d3f7931990580d2cfb33c84dcb288%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Prachi Singh GitHub proof metrics" />
@@ -77,7 +74,7 @@
 
 <h2>Technical toolkit</h2>
 
-<p align="center">
+<p>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=prachi-singh29&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F210139591%3Fu%3D8dd472420f6d3f7931990580d2cfb33c84dcb288%26v%3D4&v=recruiter-stack-1&mode=light" />
   <img src="https://www.gitskins.com/api/section/stack?username=prachi-singh29&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F210139591%3Fu%3D8dd472420f6d3f7931990580d2cfb33c84dcb288%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Prachi Singh technology stack" />
@@ -86,17 +83,17 @@
 
 <table width="100%">
 <tr>
-<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>76% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>8% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>6% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>3% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>3% of public code</sub></td>
+<td width="20%"><strong>Jupyter Notebook</strong><br /><sub>76% of public code</sub></td>
+<td width="20%"><strong>JavaScript</strong><br /><sub>8% of public code</sub></td>
+<td width="20%"><strong>Python</strong><br /><sub>6% of public code</sub></td>
+<td width="20%"><strong>HTML</strong><br /><sub>3% of public code</sub></td>
+<td width="20%"><strong>TypeScript</strong><br /><sub>3% of public code</sub></td>
 </tr>
 </table>
 
 <h2>Consistency signal</h2>
 
-<p align="center">
+<p>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=prachi-singh29&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F210139591%3Fu%3D8dd472420f6d3f7931990580d2cfb33c84dcb288%26v%3D4&v=recruiter-heatmap-1&mode=light" />
   <img src="https://www.gitskins.com/api/section/heatmap?username=prachi-singh29&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F210139591%3Fu%3D8dd472420f6d3f7931990580d2cfb33c84dcb288%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Prachi Singh contribution activity" />
@@ -108,8 +105,8 @@
 <table width="100%">
 <tr>
 <td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/prachi-singh29">GitHub</a></td>
+<td width="38%" valign="middle"><a href="https://github.com/prachi-singh29">GitHub</a></td>
 </tr>
 </table>
 
-<p align="center"><sub>Prachi Singh · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=prachi-singh29">GitSkins</a></sub></p>
+<p><sub>Prachi Singh · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=prachi-singh29">GitSkins</a></sub></p>
